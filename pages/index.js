@@ -5,6 +5,7 @@ import Hero from "@/components/home/Hero";
 import FindColleges from "@/components/home/FindColleges";
 import getAdmissionStats from "@/lib/data/admissions/getAdmissionStats";
 import CollegeComparison from "@/components/home/CollegeComparison";
+import ExploreColleges from "@/components/home/ExploreColleges";
 
 export function getStaticProps() {
   const datasetStats = getAdmissionStats();
@@ -28,10 +29,12 @@ export default function Home({ datasetStats }) {
       </Head>
 
       <main className="min-h-screen bg-[#101820]">
-  <Navbar />
-  <Hero stats={datasetStats} />
-  <FindColleges />
-  <CollegeComparison />
+      <Navbar />
+<Hero stats={datasetStats} />
+<FindColleges />
+<ExploreColleges />
+<CollegeComparison />
+  
 </main>
     </>
   );
