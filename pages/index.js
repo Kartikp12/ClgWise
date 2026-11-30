@@ -7,6 +7,7 @@ import getAdmissionStats from "@/lib/data/admissions/getAdmissionStats";
 import CollegeComparison from "@/components/home/CollegeComparison";
 import ExploreColleges from "@/components/home/ExploreColleges";
 import AdmissionAssistant from "@/components/home/AdmissionAssistant";
+import BranchCareerGuidance from "@/components/home/BranchCareerGuidance";
 
 export function getStaticProps() {
   const datasetStats = getAdmissionStats();
@@ -36,6 +37,7 @@ export default function Home({ datasetStats }) {
 <ExploreColleges />
 <CollegeComparison />
 <AdmissionAssistant />
+<BranchCareerGuidance />
   
 </main>
     </>
