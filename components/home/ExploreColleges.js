@@ -289,6 +289,18 @@ export default function ExploreColleges() {
                           </p>
                         </div>
                       </div>
+
+
+                      <a
+                        href={`/colleges/${encodeURIComponent(
+                          college.instituteCode
+                        )}`}
+                        className="mt-5 flex w-full items-center justify-center gap-2 rounded-xl border border-[#4D8DFF]/30 bg-[#4D8DFF]/10 px-4 py-3 text-sm font-semibold text-[#9DBBFF] transition hover:border-[#4D8DFF] hover:bg-[#4D8DFF]/20"
+                      >
+                        View College Details
+                        <span aria-hidden="true">→</span>
+                      </a>
+
                     </article>
                   ))}
                 </div>
